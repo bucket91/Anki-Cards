@@ -1,0 +1,78 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Bangla::Pratyay
+#tags column:3
+<div style="font-size:56px; text-align:center">বক্তব্য</div>	<div style="font-size:40px; text-align:center">√বচ + তব্য<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::তব্য p31
+<div style="font-size:56px; text-align:center">দুগ্ধ</div>	<div style="font-size:40px; text-align:center">√দুহ + ত<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::ত p31
+<div style="font-size:56px; text-align:center">মেঠো</div>	<div style="font-size:40px; text-align:center">মাঠ + উয়া<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::উয়া p31
+<div style="font-size:56px; text-align:center">যুক্তি</div>	<div style="font-size:40px; text-align:center">√যুজ + তি<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::তি p31
+<div style="font-size:56px; text-align:center">পানীয়</div>	<div style="font-size:40px; text-align:center">√পা + অনীয়<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অনীয় p31
+<div style="font-size:56px; text-align:center">ডাকাইত</div>	<div style="font-size:40px; text-align:center">√ডাক + আইত<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::আইত p31
+<div style="font-size:56px; text-align:center">ঐহিক</div>	<div style="font-size:40px; text-align:center">ইহ + ইক<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইক p31
+<div style="font-size:56px; text-align:center">প্রগতি</div>	<div style="font-size:40px; text-align:center">প্র + √গম + তি<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::তি p31
+<div style="font-size:56px; text-align:center">ঘাতক</div>	<div style="font-size:40px; text-align:center">√হন + অক<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অক p31
+<div style="font-size:56px; text-align:center">দারোয়ান</div>	<div style="font-size:40px; text-align:center">দার + ওয়ান<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ওয়ান p31
+<div style="font-size:56px; text-align:center">দোলনা</div>	<div style="font-size:40px; text-align:center">√দুল + না<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::না p31
+<div style="font-size:56px; text-align:center">দৈত্য</div>	<div style="font-size:40px; text-align:center">দিতি + য<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::য p31
+<div style="font-size:56px; text-align:center">অনুশীলন</div>	<div style="font-size:40px; text-align:center">অনু-√শীল + অন<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অন p31
+<div style="font-size:56px; text-align:center">হাতুড়ে</div>	<div style="font-size:40px; text-align:center">হাত + উড়িয়া<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::উড়িয়া p31
+<div style="font-size:56px; text-align:center">ধৈর্য</div>	<div style="font-size:40px; text-align:center">ধীর + য<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::য p31
+<div style="font-size:56px; text-align:center">শ্রবণ</div>	<div style="font-size:40px; text-align:center">√শ্রু + অন<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অন p31
+<div style="font-size:56px; text-align:center">গরিমা</div>	<div style="font-size:40px; text-align:center">গুরু + ইমন<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইমন p32
+<div style="font-size:56px; text-align:center">দ্রষ্টব্য</div>	<div style="font-size:40px; text-align:center">√দৃশ + তব্য<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::তব্য p32
+<div style="font-size:56px; text-align:center">দ্রাঘিমা</div>	<div style="font-size:40px; text-align:center">দীর্ঘ + ইমন<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইমন p32
+<div style="font-size:56px; text-align:center">পাঠক</div>	<div style="font-size:40px; text-align:center">√পঠ + অক<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অক p32
+<div style="font-size:56px; text-align:center">সম্রাট</div>	<div style="font-size:40px; text-align:center">সম-√রাজ + ক্বিপ<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::ক্বিপ p32
+<div style="font-size:56px; text-align:center">গৌরব</div>	<div style="font-size:40px; text-align:center">গুরু + ষ্ণ<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ষ্ণ p32
+<div style="font-size:56px; text-align:center">যৌবন</div>	<div style="font-size:40px; text-align:center">যুব + অন<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::অন p32
+<div style="font-size:56px; text-align:center">স্থাবর</div>	<div style="font-size:40px; text-align:center">√স্থা + বর<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::বর p32
+<div style="font-size:56px; text-align:center">কৌটিল্য</div>	<div style="font-size:40px; text-align:center">কুটিল + য<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::য p32
+<div style="font-size:56px; text-align:center">দাহ্য</div>	<div style="font-size:40px; text-align:center">√দহ + য<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::য p32
+<div style="font-size:56px; text-align:center">মেধাবী</div>	<div style="font-size:40px; text-align:center">মেধা + বিন<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::বিন p32
+<div style="font-size:56px; text-align:center">ভক্ত</div>	<div style="font-size:40px; text-align:center">√ভজ + ত<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::ত p32
+<div style="font-size:56px; text-align:center">স্মরণীয়</div>	<div style="font-size:40px; text-align:center">√স্মৃ + অনীয়<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অনীয় p32
+<div style="font-size:56px; text-align:center">সৌমিত্র</div>	<div style="font-size:40px; text-align:center">সুমিত্রা + অ<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::অ p32
+<div style="font-size:56px; text-align:center">ধরণী</div>	<div style="font-size:40px; text-align:center">√ধৃ + অনী<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অনী p32
+<div style="font-size:56px; text-align:center">সৃষ্টি</div>	<div style="font-size:40px; text-align:center">√সৃজ + তি<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::তি p32
+<div style="font-size:56px; text-align:center">বিক্রয়</div>	<div style="font-size:40px; text-align:center">বি-√ক্রী + অ<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অ p33
+<div style="font-size:56px; text-align:center">সাঁতারু</div>	<div style="font-size:40px; text-align:center">সাঁতার + উ<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::উ p33
+<div style="font-size:56px; text-align:center">মহিমা</div>	<div style="font-size:40px; text-align:center">মহৎ + ইমন<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইমন p33
+<div style="font-size:56px; text-align:center">তবলচি</div>	<div style="font-size:40px; text-align:center">তবল + চি<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::চি p33
+<div style="font-size:56px; text-align:center">প্রশান্তি</div>	<div style="font-size:40px; text-align:center">প্র-√শম + তি<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::তি p33
+<div style="font-size:56px; text-align:center">প্রসূতি</div>	<div style="font-size:40px; text-align:center">প্র-√সূ + তি<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::তি p33
+<div style="font-size:56px; text-align:center">দায়ী</div>	<div style="font-size:40px; text-align:center">√দা + ইন<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::ইন p33
+<div style="font-size:56px; text-align:center">সার্বভৌম</div>	<div style="font-size:40px; text-align:center">সর্বভূমি + অ<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::অ p33
+<div style="font-size:56px; text-align:center">প্রাত্যহিক</div>	<div style="font-size:40px; text-align:center">প্রত্যহ + ইক<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইক p33
+<div style="font-size:56px; text-align:center">বিদ্যুৎ</div>	<div style="font-size:40px; text-align:center">বি-√দ্যুৎ + ক্বিপ<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::ক্বিপ p33
+<div style="font-size:56px; text-align:center">জেলে</div>	<div style="font-size:40px; text-align:center">জাল + ইয়া<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইয়া p33
+<div style="font-size:56px; text-align:center">পাশ্চাত্য</div>	<div style="font-size:40px; text-align:center">পশ্চাৎ + য<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::য p33
+<div style="font-size:56px; text-align:center">নশ্বর</div>	<div style="font-size:40px; text-align:center">√নশ + বর<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::বর p33
+<div style="font-size:56px; text-align:center">পাথুরে</div>	<div style="font-size:40px; text-align:center">পাথর + ইয়া<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইয়া p33
+<div style="font-size:56px; text-align:center">শাসন</div>	<div style="font-size:40px; text-align:center">√শাস + অন<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অন p33
+<div style="font-size:56px; text-align:center">দৈব</div>	<div style="font-size:40px; text-align:center">দেব + অ<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::অ p33
+<div style="font-size:56px; text-align:center">বসতি</div>	<div style="font-size:40px; text-align:center">√বস + অতি<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অতি p33
+<div style="font-size:56px; text-align:center">সর্বাঙ্গীণ</div>	<div style="font-size:40px; text-align:center">সর্বাঙ্গ + ঈন<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ঈন p33
+<div style="font-size:56px; text-align:center">ভাবুক</div>	<div style="font-size:40px; text-align:center">√ভূ + উক<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::উক p33
+<div style="font-size:56px; text-align:center">আকর্ষণ</div>	<div style="font-size:40px; text-align:center">আ-√কৃষ + অন<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অন p33
+<div style="font-size:56px; text-align:center">স্মারক</div>	<div style="font-size:40px; text-align:center">√স্মৃ + অক<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অক p34
+<div style="font-size:56px; text-align:center">বিজ্ঞান</div>	<div style="font-size:40px; text-align:center">বি-√জ্ঞা + অন<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অন p34
+<div style="font-size:56px; text-align:center">শোক</div>	<div style="font-size:40px; text-align:center">√শুচ + অ<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অ p34
+<div style="font-size:56px; text-align:center">সৌরভ</div>	<div style="font-size:40px; text-align:center">সুরভি + অ<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::অ p34
+<div style="font-size:56px; text-align:center">সিক্ত</div>	<div style="font-size:40px; text-align:center">√সিচ + ত<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::ত p34
+<div style="font-size:56px; text-align:center">মানব</div>	<div style="font-size:40px; text-align:center">মনু + অ<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::অ p34
+<div style="font-size:56px; text-align:center">প্রজ্বলন</div>	<div style="font-size:40px; text-align:center">প্র-√জ্বল + অন<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অন p34
+<div style="font-size:56px; text-align:center">প্রবহমান</div>	<div style="font-size:40px; text-align:center">প্র-√বহ + শানচ<br><b>কৃৎ প্রত্যয়</b><br><span style="font-size:26px">বিকল্প: প্র-√বহ + মান</span></div>	প্রত্যয়::কৃৎ suffix::শানচ p34
+<div style="font-size:56px; text-align:center">যুদ্ধ</div>	<div style="font-size:40px; text-align:center">√যুধ + ত<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::ত p34
+<div style="font-size:56px; text-align:center">বিধাতা</div>	<div style="font-size:40px; text-align:center">বি-√ধা + তা<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::তা p34
+<div style="font-size:56px; text-align:center">লাবণ্য</div>	<div style="font-size:40px; text-align:center">লবণ + য<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::য p34
+<div style="font-size:56px; text-align:center">বর্ধমান</div>	<div style="font-size:40px; text-align:center">√বৃধ + শানচ<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::শানচ p34
+<div style="font-size:56px; text-align:center">পুলকিত</div>	<div style="font-size:40px; text-align:center">পুলক + ইত<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইত p34
+<div style="font-size:56px; text-align:center">জটিল</div>	<div style="font-size:40px; text-align:center">জটা + ইল<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইল p34
+<div style="font-size:56px; text-align:center">সাম্য</div>	<div style="font-size:40px; text-align:center">সম + য<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::য p34
+<div style="font-size:56px; text-align:center">পার্থিব</div>	<div style="font-size:40px; text-align:center">পৃথিবী + অ<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::অ p34
+<div style="font-size:56px; text-align:center">পৌরাণিক</div>	<div style="font-size:40px; text-align:center">পুরাণ + ইক<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::ইক p34
+<div style="font-size:56px; text-align:center">শ্রোতা</div>	<div style="font-size:40px; text-align:center">√শ্রু + তা<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::তা p34
+<div style="font-size:56px; text-align:center">সহ্য</div>	<div style="font-size:40px; text-align:center">√সহ + য<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::য p34
+<div style="font-size:56px; text-align:center">যোগ</div>	<div style="font-size:40px; text-align:center">√যুজ + অ<br><b>কৃৎ প্রত্যয়</b></div>	প্রত্যয়::কৃৎ suffix::অ p34
+<div style="font-size:56px; text-align:center">ভেতো</div>	<div style="font-size:40px; text-align:center">ভাত + উয়া<br><b>তদ্ধিত প্রত্যয়</b></div>	প্রত্যয়::তদ্ধিত suffix::উয়া p34
