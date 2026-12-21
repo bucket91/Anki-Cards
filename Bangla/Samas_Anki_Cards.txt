@@ -1,0 +1,192 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Bangla::Shomash
+#tags column:3
+<div style="font-size:56px; text-align:center">তেপান্তর</div>	<div style="font-size:40px; text-align:center">তিন প্রান্তের সমাহার<br><b>দ্বিগু</b></div>	সমাস::দ্বিগু p1
+<div style="font-size:56px; text-align:center">নবপৃথিবী</div>	<div style="font-size:40px; text-align:center">নব যে পৃথিবী<br><b>কর্মধারয়</b></div>	সমাস::কর্মধারয় p1
+<div style="font-size:56px; text-align:center">বেওয়ারিশ</div>	<div style="font-size:40px; text-align:center">ওয়ারিশ নেই যার<br><b>নঞ্ বহুব্রীহি</b></div>	সমাস::নঞ্_বহুব্রীহি p1
+<div style="font-size:56px; text-align:center">দেশ পলাতক</div>	<div style="font-size:40px; text-align:center">দেশ থেকে পলাতক<br><b>৫মী তৎপুরুষ</b></div>	সমাস::৫মী_তৎপুরুষ p1
+<div style="font-size:56px; text-align:center">ভবনদী</div>	<div style="font-size:40px; text-align:center">ভব রূপ নদী<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p1
+<div style="font-size:56px; text-align:center">মোহনিদ্রা</div>	<div style="font-size:40px; text-align:center">মোহ রূপ নিদ্রা<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p1
+<div style="font-size:56px; text-align:center">ধর্মঘট</div>	<div style="font-size:40px; text-align:center">ধর্ম রক্ষার্থে ঘট<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p1
+<div style="font-size:56px; text-align:center">বিদ্যাসাগর</div>	<div style="font-size:40px; text-align:center">বিদ্যা রূপ সাগর<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p1
+<div style="font-size:56px; text-align:center">মুক্তিযুদ্ধ</div>	<div style="font-size:40px; text-align:center">মুক্তির নিমিত্তে যুদ্ধ<br><b>৪র্থী তৎপুরুষ</b></div>	সমাস::৪র্থী_তৎপুরুষ p1
+<div style="font-size:56px; text-align:center">মনগড়া</div>	<div style="font-size:40px; text-align:center">মন দিয়ে গড়া<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p1
+<div style="font-size:56px; text-align:center">দম্পতি</div>	<div style="font-size:40px; text-align:center">জায়া ও পতি<br><b>দ্বন্দ্ব</b></div>	সমাস::দ্বন্দ্ব p1
+<div style="font-size:56px; text-align:center">পুষ্পসৌরভ</div>	<div style="font-size:40px; text-align:center">পুষ্পের সৌরভ<br><b>৬ষ্ঠী তৎপুরুষ</b></div>	সমাস::৬ষ্ঠী_তৎপুরুষ p1
+<div style="font-size:56px; text-align:center">যৌবনসূর্য</div>	<div style="font-size:40px; text-align:center">যৌবন রূপ সূর্য<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p1
+<div style="font-size:56px; text-align:center">বজ্রকঠোর</div>	<div style="font-size:40px; text-align:center">বজ্রের ন্যায় কঠোর<br><b>উপমান কর্মধারয়</b></div>	সমাস::উপমান_কর্মধারয় p1
+<div style="font-size:56px; text-align:center">যথাসাধ্য</div>	<div style="font-size:40px; text-align:center">সাধ্যকে অতিক্রম না করে<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p1
+<div style="font-size:56px; text-align:center">মহাজন</div>	<div style="font-size:40px; text-align:center">মহান যে জন<br><b>কর্মধারয়</b></div>	সমাস::কর্মধারয় p1
+<div style="font-size:56px; text-align:center">মুখচন্দ্র</div>	<div style="font-size:40px; text-align:center">চন্দ্রের ন্যায় মুখ<br><b>উপমিত কর্মধারয়</b></div>	সমাস::উপমিত_কর্মধারয় p1
+<div style="font-size:56px; text-align:center">নদীমাতৃক</div>	<div style="font-size:40px; text-align:center">নদী মাতা যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p1
+<div style="font-size:56px; text-align:center">সহৃদয়</div>	<div style="font-size:40px; text-align:center">হৃদয়ের সহিত বর্তমান<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p1
+<div style="font-size:56px; text-align:center">যুগান্তর</div>	<div style="font-size:40px; text-align:center">অন্য যুগ<br><b>নিত্য</b></div>	সমাস::নিত্য p1
+<div style="font-size:56px; text-align:center">গায়ে হলুদ</div>	<div style="font-size:40px; text-align:center">গায়ে হলুদ দেওয়া হয় যে অনুষ্ঠানে<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p2
+<div style="font-size:56px; text-align:center">মনোরোগ</div>	<div style="font-size:40px; text-align:center">মনে রোগ<br><b>৭মী তৎপুরুষ</b></div>	সমাস::৭মী_তৎপুরুষ p2
+<div style="font-size:56px; text-align:center">ফুলকুমারী</div>	<div style="font-size:40px; text-align:center">কুমারী ফুলের ন্যায়<br><b>উপমিত কর্মধারয়</b></div>	সমাস::উপমিত_কর্মধারয় p2
+<div style="font-size:56px; text-align:center">বিশ্ববিদ্যালয়</div>	<div style="font-size:40px; text-align:center">বিশ্ববিদ্যার আলয়<br><b>৬ষ্ঠী তৎপুরুষ</b></div>	সমাস::৬ষ্ঠী_তৎপুরুষ p2
+<div style="font-size:56px; text-align:center">বাগদত্তা</div>	<div style="font-size:40px; text-align:center">বাক দ্বারা দত্তা<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p2
+<div style="font-size:56px; text-align:center">অপরাহ্ণ</div>	<div style="font-size:40px; text-align:center">অহ্নের অপরভাগ<br><b>৬ষ্ঠী তৎপুরুষ</b></div>	সমাস::৬ষ্ঠী_তৎপুরুষ p2
+<div style="font-size:56px; text-align:center">লোকান্তর</div>	<div style="font-size:40px; text-align:center">অন্য লোক<br><b>নিত্য</b></div>	সমাস::নিত্য p2
+<div style="font-size:56px; text-align:center">মৌমাছি</div>	<div style="font-size:40px; text-align:center">মৌ আশ্রিত মাছি<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p2
+<div style="font-size:56px; text-align:center">হাতাহাতি</div>	<div style="font-size:40px; text-align:center">হাতে হাতে যে লড়াই<br><b>ব্যতিহার বহুব্রীহি</b></div>	সমাস::ব্যতিহার_বহুব্রীহি p2
+<div style="font-size:56px; text-align:center">হাতেখড়ি</div>	<div style="font-size:40px; text-align:center">হাতে খড়ি দেওয়া হয় যে অনুষ্ঠানে<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p2
+<div style="font-size:56px; text-align:center">বিস্ময়াপন্ন</div>	<div style="font-size:40px; text-align:center">বিস্ময়কে আপন্ন<br><b>২য়া তৎপুরুষ</b></div>	সমাস::২য়া_তৎপুরুষ p2
+<div style="font-size:56px; text-align:center">অহোরাত্র</div>	<div style="font-size:40px; text-align:center">অহঃ ও রাত্রি<br><b>দ্বন্দ্ব</b></div>	সমাস::দ্বন্দ্ব p2
+<div style="font-size:56px; text-align:center">সহোদর</div>	<div style="font-size:40px; text-align:center">সমান উদর যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p2
+<div style="font-size:56px; text-align:center">অমর</div>	<div style="font-size:40px; text-align:center">মরণ নেই যার<br><b>নঞ্ বহুব্রীহি</b></div>	সমাস::নঞ্_বহুব্রীহি p2
+<div style="font-size:56px; text-align:center">নরাধম</div>	<div style="font-size:40px; text-align:center">অধম যে নর<br><b>কর্মধারয়</b></div>	সমাস::কর্মধারয় p2
+<div style="font-size:56px; text-align:center">উপশহর</div>	<div style="font-size:40px; text-align:center">শহরের সদৃশ<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p2
+<div style="font-size:56px; text-align:center">উপকূল</div>	<div style="font-size:40px; text-align:center">কূলের সমীপে<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p2
+<div style="font-size:56px; text-align:center">কুশীলব</div>	<div style="font-size:40px; text-align:center">কুশ ও লব<br><b>দ্বন্দ্ব</b></div>	সমাস::দ্বন্দ্ব p2
+<div style="font-size:56px; text-align:center">পঙ্কজ</div>	<div style="font-size:40px; text-align:center">পঙ্কে জন্মে যা<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p3
+<div style="font-size:56px; text-align:center">কচুকাটা</div>	<div style="font-size:40px; text-align:center">কচুর ন্যায় কাটা<br><b>উপমান কর্মধারয়</b></div>	সমাস::উপমান_কর্মধারয় p3
+<div style="font-size:56px; text-align:center">শ্রমলব্ধ</div>	<div style="font-size:40px; text-align:center">শ্রম দ্বারা লব্ধ<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p3
+<div style="font-size:56px; text-align:center">শাপমুক্ত</div>	<div style="font-size:40px; text-align:center">শাপ থেকে মুক্ত<br><b>৫মী তৎপুরুষ</b></div>	সমাস::৫মী_তৎপুরুষ p3
+<div style="font-size:56px; text-align:center">বনোভোজন</div>	<div style="font-size:40px; text-align:center">বনে ভোজন<br><b>৭মী তৎপুরুষ</b></div>	সমাস::৭মী_তৎপুরুষ p3
+<div style="font-size:56px; text-align:center">কেবল দর্শন</div>	<div style="font-size:40px; text-align:center">দর্শনমাত্র<br><b>নিত্য</b></div>	সমাস::নিত্য p3
+<div style="font-size:56px; text-align:center">দশানন</div>	<div style="font-size:40px; text-align:center">দশ আনন যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p3
+<div style="font-size:56px; text-align:center">বকধার্মিক</div>	<div style="font-size:40px; text-align:center">বকের ন্যায় ধার্মিক<br><b>উপমান কর্মধারয়</b></div>	সমাস::উপমান_কর্মধারয় p3
+<div style="font-size:56px; text-align:center">দণ্ডপানি</div>	<div style="font-size:40px; text-align:center">দণ্ড পানিতে যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p3
+<div style="font-size:56px; text-align:center">অনাশ্রিত</div>	<div style="font-size:40px; text-align:center">নয় আশ্রিত<br><b>নঞ্ তৎপুরুষ</b></div>	সমাস::নঞ্_তৎপুরুষ p3
+<div style="font-size:56px; text-align:center">জনাকীর্ণ</div>	<div style="font-size:40px; text-align:center">জন দ্বারা আকীর্ণ<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p3
+<div style="font-size:56px; text-align:center">যুদ্ধযাত্রা</div>	<div style="font-size:40px; text-align:center">যুদ্ধের নিমিত্তে যাত্রা<br><b>৪র্থী তৎপুরুষ</b></div>	সমাস::৪র্থী_তৎপুরুষ p3
+<div style="font-size:56px; text-align:center">হিতাহিত</div>	<div style="font-size:40px; text-align:center">হিত ও অহিত<br><b>দ্বন্দ্ব</b></div>	সমাস::দ্বন্দ্ব p3
+<div style="font-size:56px; text-align:center">উর্ণনাভ</div>	<div style="font-size:40px; text-align:center">উর্ণ নাভিতে যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p3
+<div style="font-size:56px; text-align:center">দুর্ভিক্ষ</div>	<div style="font-size:40px; text-align:center">ভিক্ষার অভাব<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p3
+<div style="font-size:56px; text-align:center">নীলকণ্ঠ</div>	<div style="font-size:40px; text-align:center">নীল কণ্ঠ যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p3
+<div style="font-size:56px; text-align:center">কালস্রোত</div>	<div style="font-size:40px; text-align:center">কাল রূপ স্রোত<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p3
+<div style="font-size:56px; text-align:center">নবরত্ন</div>	<div style="font-size:40px; text-align:center">নয় রত্নের সমাহার<br><b>দ্বিগু</b></div>	সমাস::দ্বিগু p3
+<div style="font-size:56px; text-align:center">গুরুভক্তি</div>	<div style="font-size:40px; text-align:center">গুরুকে ভক্তি<br><b>৪র্থী তৎপুরুষ</b></div>	সমাস::৪র্থী_তৎপুরুষ p4
+<div style="font-size:56px; text-align:center">আকাশ নীল</div>	<div style="font-size:40px; text-align:center">আকাশের ন্যায় নীল<br><b>উপমান কর্মধারয়</b></div>	সমাস::উপমান_কর্মধারয় p4
+<div style="font-size:56px; text-align:center">বিপত্নীক</div>	<div style="font-size:40px; text-align:center">পত্নী গত হয়েছে যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p4
+<div style="font-size:56px; text-align:center">তপোবন</div>	<div style="font-size:40px; text-align:center">তপের নিমিত্তে বন<br><b>৪র্থী তৎপুরুষ</b></div>	সমাস::৪র্থী_তৎপুরুষ p4
+<div style="font-size:56px; text-align:center">প্রাণপাখি</div>	<div style="font-size:40px; text-align:center">প্রাণ রূপ পাখি<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p4
+<div style="font-size:56px; text-align:center">মকরমুখো</div>	<div style="font-size:40px; text-align:center">মকরের ন্যায় মুখ যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p4
+<div style="font-size:56px; text-align:center">ইন্দ্রজিৎ</div>	<div style="font-size:40px; text-align:center">ইন্দ্রকে জয় করেছে যে<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p4
+<div style="font-size:56px; text-align:center">গজানন</div>	<div style="font-size:40px; text-align:center">গজের ন্যায় আনন যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p4
+<div style="font-size:56px; text-align:center">পসুরি</div>	<div style="font-size:40px; text-align:center">পাঁচ সের ওজন যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p4
+<div style="font-size:56px; text-align:center">অগ্রদূত</div>	<div style="font-size:40px; text-align:center">অগ্রে দূত<br><b>৭মী তৎপুরুষ</b></div>	সমাস::৭মী_তৎপুরুষ p4
+<div style="font-size:56px; text-align:center">আশীবিষ</div>	<div style="font-size:40px; text-align:center">আশীতে বিষ যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p4
+<div style="font-size:56px; text-align:center">বীণাপাণি</div>	<div style="font-size:40px; text-align:center">বীণা পাণিতে যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p4
+<div style="font-size:56px; text-align:center">সৈন্য-সামন্ত</div>	<div style="font-size:40px; text-align:center">সৈন্য ও সামন্ত<br><b>দ্বন্দ্ব</b></div>	সমাস::দ্বন্দ্ব p4
+<div style="font-size:56px; text-align:center">বেতার</div>	<div style="font-size:40px; text-align:center">তার নেই যার<br><b>নঞ্ বহুব্রীহি</b></div>	সমাস::নঞ্_বহুব্রীহি p4
+<div style="font-size:56px; text-align:center">রাজর্ষি</div>	<div style="font-size:40px; text-align:center">রাজা অথচ ঋষি<br><b>কর্মধারয়</b></div>	সমাস::কর্মধারয় p4
+<div style="font-size:56px; text-align:center">মতান্তর</div>	<div style="font-size:40px; text-align:center">অন্য মত<br><b>নিত্য</b></div>	সমাস::নিত্য p4
+<div style="font-size:56px; text-align:center">ক্ষণজীবী</div>	<div style="font-size:40px; text-align:center">ক্ষণকাল ব্যাপিয়া জীবী<br><b>২য়া তৎপুরুষ</b></div>	সমাস::২য়া_তৎপুরুষ p4
+<div style="font-size:56px; text-align:center">রাঙামাটি</div>	<div style="font-size:40px; text-align:center">রঙিন যে মাটি<br><b>কর্মধারয়</b></div>	সমাস::কর্মধারয় p4
+<div style="font-size:56px; text-align:center">আহত</div>	<div style="font-size:40px; text-align:center">ঈষৎ হত<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p4
+<div style="font-size:56px; text-align:center">সলিল সমাধি</div>	<div style="font-size:40px; text-align:center">সলিলে সমাধি<br><b>৭মী তৎপুরুষ</b></div>	সমাস::৭মী_তৎপুরুষ p4
+<div style="font-size:56px; text-align:center">রাজদণ্ড</div>	<div style="font-size:40px; text-align:center">রাজা কর্তৃক দণ্ড<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p5
+<div style="font-size:56px; text-align:center">পলান্ন</div>	<div style="font-size:40px; text-align:center">পল মিশ্রিত অন্ন<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p5
+<div style="font-size:56px; text-align:center">চিরসুখী</div>	<div style="font-size:40px; text-align:center">চিরকাল ব্যাপিয়া সুখী<br><b>২য়া তৎপুরুষ</b></div>	সমাস::২য়া_তৎপুরুষ p5
+<div style="font-size:56px; text-align:center">আরক্তিম</div>	<div style="font-size:40px; text-align:center">ঈষৎ রক্তিম<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p5
+<div style="font-size:56px; text-align:center">কবিগুরু</div>	<div style="font-size:40px; text-align:center">কবিদের গুরু<br><b>৬ষ্ঠী তৎপুরুষ</b></div>	সমাস::৬ষ্ঠী_তৎপুরুষ p5
+<div style="font-size:56px; text-align:center">আয়কর</div>	<div style="font-size:40px; text-align:center">আয়ের উপর কর<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p5
+<div style="font-size:56px; text-align:center">চরণকমল</div>	<div style="font-size:40px; text-align:center">চরণ কমলের ন্যায়<br><b>উপমিত কর্মধারয়</b></div>	সমাস::উপমিত_কর্মধারয় p5
+<div style="font-size:56px; text-align:center">অনাহূত</div>	<div style="font-size:40px; text-align:center">নয় আহূত<br><b>নঞ্ তৎপুরুষ</b></div>	সমাস::নঞ্_তৎপুরুষ p5
+<div style="font-size:56px; text-align:center">গুণমুগ্ধ</div>	<div style="font-size:40px; text-align:center">গুণ দ্বারা মুগ্ধ<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p5
+<div style="font-size:56px; text-align:center">দেবদত্ত</div>	<div style="font-size:40px; text-align:center">দেবতাকে দত্ত<br><b>৪র্থী তৎপুরুষ</b></div>	সমাস::৪র্থী_তৎপুরুষ p5
+<div style="font-size:56px; text-align:center">সপ্তর্ষি</div>	<div style="font-size:40px; text-align:center">সপ্ত ঋষির সমাহার<br><b>দ্বিগু</b></div>	সমাস::দ্বিগু p5
+<div style="font-size:56px; text-align:center">যথাবিধি</div>	<div style="font-size:40px; text-align:center">বিধিকে অতিক্রম না করে<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p5
+<div style="font-size:56px; text-align:center">রাজপুত্র</div>	<div style="font-size:40px; text-align:center">রাজার পুত্র<br><b>৬ষ্ঠী তৎপুরুষ</b></div>	সমাস::৬ষ্ঠী_তৎপুরুষ p5
+<div style="font-size:56px; text-align:center">চতুর্দশপদী</div>	<div style="font-size:40px; text-align:center">চৌদ্দ পদ আছে যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p5
+<div style="font-size:56px; text-align:center">গৃহস্থ</div>	<div style="font-size:40px; text-align:center">গৃহে স্থিত যিনি<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p5
+<div style="font-size:56px; text-align:center">পকেটমার</div>	<div style="font-size:40px; text-align:center">পকেট মারে যে<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p5
+<div style="font-size:56px; text-align:center">বিমনা</div>	<div style="font-size:40px; text-align:center">বিচলিত মন যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p5
+<div style="font-size:56px; text-align:center">উত্তরোত্তর</div>	<div style="font-size:40px; text-align:center">উত্তর থেকে উত্তর<br><b>৫মী তৎপুরুষ</b></div>	সমাস::৫মী_তৎপুরুষ p6
+<div style="font-size:56px; text-align:center">বীরকেশরী</div>	<div style="font-size:40px; text-align:center">বীরের ন্যায় কেশর যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p6
+<div style="font-size:56px; text-align:center">সত্যভ্রষ্ট</div>	<div style="font-size:40px; text-align:center">সত্য থেকে ভ্রষ্ট<br><b>৫মী তৎপুরুষ</b></div>	সমাস::৫মী_তৎপুরুষ p6
+<div style="font-size:56px; text-align:center">তেপায়া</div>	<div style="font-size:40px; text-align:center">তিন পা আছে যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p6
+<div style="font-size:56px; text-align:center">বিশালাক্ষী</div>	<div style="font-size:40px; text-align:center">বিশাল অক্ষি যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p6
+<div style="font-size:56px; text-align:center">চোখাচোখি</div>	<div style="font-size:40px; text-align:center">চোখে চোখে যে কথা<br><b>ব্যতিহার বহুব্রীহি</b></div>	সমাস::ব্যতিহার_বহুব্রীহি p6
+<div style="font-size:56px; text-align:center">তুষারধবল</div>	<div style="font-size:40px; text-align:center">তুষারের ন্যায় ধবল<br><b>উপমান কর্মধারয়</b></div>	সমাস::উপমান_কর্মধারয় p6
+<div style="font-size:56px; text-align:center">বিলাতফেরত</div>	<div style="font-size:40px; text-align:center">বিলাত থেকে ফেরত<br><b>৫মী তৎপুরুষ</b></div>	সমাস::৫মী_তৎপুরুষ p6
+<div style="font-size:56px; text-align:center">পল্লিকবি</div>	<div style="font-size:40px; text-align:center">পল্লির কবি<br><b>৬ষ্ঠী তৎপুরুষ</b></div>	সমাস::৬ষ্ঠী_তৎপুরুষ p6
+<div style="font-size:56px; text-align:center">গ্রন্থকার</div>	<div style="font-size:40px; text-align:center">গ্রন্থ রচনা করেন যিনি<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p6
+<div style="font-size:56px; text-align:center">প্রভাকর</div>	<div style="font-size:40px; text-align:center">প্রভা করে যা<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p6
+<div style="font-size:56px; text-align:center">ত্রিফলা</div>	<div style="font-size:40px; text-align:center">তিন ফলের সমাহার<br><b>দ্বিগু</b></div>	সমাস::দ্বিগু p6
+<div style="font-size:56px; text-align:center">যথেষ্ট</div>	<div style="font-size:40px; text-align:center">ইষ্টকে অতিক্রম না করে<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p6
+<div style="font-size:56px; text-align:center">অতীন্দ্রিয়</div>	<div style="font-size:40px; text-align:center">ইন্দ্রিয়কে অতিক্রম না করে<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p6
+<div style="font-size:56px; text-align:center">ফুলকপি</div>	<div style="font-size:40px; text-align:center">কপি ফুলের ন্যায়<br><b>উপমিত কর্মধারয়</b></div>	সমাস::উপমিত_কর্মধারয় p6
+<div style="font-size:56px; text-align:center">আলুনি</div>	<div style="font-size:40px; text-align:center">নুনের অভাব<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p6
+<div style="font-size:56px; text-align:center">শতায়ু</div>	<div style="font-size:40px; text-align:center">শত আয়ু যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p6
+<div style="font-size:56px; text-align:center">অনতিবৃহৎ</div>	<div style="font-size:40px; text-align:center">নয় অতি বৃহৎ<br><b>নঞ্ তৎপুরুষ</b></div>	সমাস::নঞ্_তৎপুরুষ p6
+<div style="font-size:56px; text-align:center">অস্ত্রোপচার</div>	<div style="font-size:40px; text-align:center">অস্ত্র দ্বারা উপচার<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p7
+<div style="font-size:56px; text-align:center">আমূল</div>	<div style="font-size:40px; text-align:center">মূল পর্যন্ত<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p7
+<div style="font-size:56px; text-align:center">প্রত্যক্ষ</div>	<div style="font-size:40px; text-align:center">অক্ষির সম্মুখ<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p7
+<div style="font-size:56px; text-align:center">জ্যোৎস্নারাত</div>	<div style="font-size:40px; text-align:center">জ্যোৎস্না শোভিত রাত<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p7
+<div style="font-size:56px; text-align:center">প্রাণপ্রিয়</div>	<div style="font-size:40px; text-align:center">প্রাণের চেয়ে প্রিয়<br><b>৫মী তৎপুরুষ</b></div>	সমাস::৫মী_তৎপুরুষ p7
+<div style="font-size:56px; text-align:center">উপকণ্ঠ</div>	<div style="font-size:40px; text-align:center">কণ্ঠের সমীপে<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p7
+<div style="font-size:56px; text-align:center">জয়পতাকা</div>	<div style="font-size:40px; text-align:center">জয় সূচক পতাকা<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p7
+<div style="font-size:56px; text-align:center">পদদলিত</div>	<div style="font-size:40px; text-align:center">পদ দ্বারা দলিত<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p7
+<div style="font-size:56px; text-align:center">দেহলতা</div>	<div style="font-size:40px; text-align:center">দেহ লতার ন্যায়<br><b>উপমিত কর্মধারয়</b></div>	সমাস::উপমিত_কর্মধারয় p7
+<div style="font-size:56px; text-align:center">রাজধানী</div>	<div style="font-size:40px; text-align:center">রাজার ধানী<br><b>৬ষ্ঠী তৎপুরুষ</b></div>	সমাস::৬ষ্ঠী_তৎপুরুষ p7
+<div style="font-size:56px; text-align:center">মেঘলুপ্ত</div>	<div style="font-size:40px; text-align:center">মেঘ দ্বারা লুপ্ত<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p7
+<div style="font-size:56px; text-align:center">জীবনপ্রদীপ</div>	<div style="font-size:40px; text-align:center">জীবন রূপ প্রদীপ<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p7
+<div style="font-size:56px; text-align:center">গৃহকর্ত্রী</div>	<div style="font-size:40px; text-align:center">গৃহের কর্ত্রী<br><b>৬ষ্ঠী তৎপুরুষ</b></div>	সমাস::৬ষ্ঠী_তৎপুরুষ p7
+<div style="font-size:56px; text-align:center">মিঠেকড়া</div>	<div style="font-size:40px; text-align:center">যা মিঠা তাই কড়া<br><b>কর্মধারয়</b></div>	সমাস::কর্মধারয় p7
+<div style="font-size:56px; text-align:center">শশব্যস্ত</div>	<div style="font-size:40px; text-align:center">শশের ন্যায় ব্যস্ত<br><b>উপমান কর্মধারয়</b></div>	সমাস::উপমান_কর্মধারয় p7
+<div style="font-size:56px; text-align:center">খড়মপা</div>	<div style="font-size:40px; text-align:center">খড়মের মতো পা যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p7
+<div style="font-size:56px; text-align:center">তেভাগা</div>	<div style="font-size:40px; text-align:center">তিন ভাগ যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p7
+<div style="font-size:56px; text-align:center">সর্বশ্রেষ্ঠ</div>	<div style="font-size:40px; text-align:center">সবার চেয়ে শ্রেষ্ঠ<br><b>৫মী তৎপুরুষ</b></div>	সমাস::৫মী_তৎপুরুষ p7
+<div style="font-size:56px; text-align:center">মধুকর</div>	<div style="font-size:40px; text-align:center">মধু সংগ্রহ করে যে<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p8
+<div style="font-size:56px; text-align:center">পানাপুকুর</div>	<div style="font-size:40px; text-align:center">পানা আচ্ছাদিত পুকুর<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p8
+<div style="font-size:56px; text-align:center">সুশীল</div>	<div style="font-size:40px; text-align:center">সু (সুন্দর) শীল যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p8
+<div style="font-size:56px; text-align:center">সেতার</div>	<div style="font-size:40px; text-align:center">তিন তার যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p8
+<div style="font-size:56px; text-align:center">মনবিহঙ্গ</div>	<div style="font-size:40px; text-align:center">মন রূপ বিহঙ্গ<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p8
+<div style="font-size:56px; text-align:center">তিমিরবিদারি</div>	<div style="font-size:40px; text-align:center">তিমির বিদীর্ণ করে যা<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p8
+<div style="font-size:56px; text-align:center">দুধভাত</div>	<div style="font-size:40px; text-align:center">দুধ মিশ্রিত ভাত<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p8
+<div style="font-size:56px; text-align:center">নিমতিতা</div>	<div style="font-size:40px; text-align:center">নিমের ন্যায় তিতা<br><b>উপমান কর্মধারয়</b></div>	সমাস::উপমান_কর্মধারয় p8
+<div style="font-size:56px; text-align:center">ছেলে মেয়ে</div>	<div style="font-size:40px; text-align:center">ছেলে ও মেয়ে<br><b>দ্বন্দ্ব</b></div>	সমাস::দ্বন্দ্ব p8
+<div style="font-size:56px; text-align:center">দ্রুতগামী</div>	<div style="font-size:40px; text-align:center">দ্রুত গমন করে যে<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p8
+<div style="font-size:56px; text-align:center">অকাল বার্ধক্য</div>	<div style="font-size:40px; text-align:center">অকালে বার্ধক্য<br><b>৭মী তৎপুরুষ</b></div>	সমাস::৭মী_তৎপুরুষ p8
+<div style="font-size:56px; text-align:center">ভরণপোষণ</div>	<div style="font-size:40px; text-align:center">ভরণ ও পোষণ<br><b>দ্বন্দ্ব</b></div>	সমাস::দ্বন্দ্ব p8
+<div style="font-size:56px; text-align:center">বেহায়া</div>	<div style="font-size:40px; text-align:center">হায়া নেই যার<br><b>নঞ্ বহুব্রীহি</b></div>	সমাস::নঞ্_বহুব্রীহি p8
+<div style="font-size:56px; text-align:center">গিন্নিমা</div>	<div style="font-size:40px; text-align:center">যিনি গিন্নী তিনি মা<br><b>কর্মধারয়</b></div>	সমাস::কর্মধারয় p8
+<div style="font-size:56px; text-align:center">কর্মকর্তা</div>	<div style="font-size:40px; text-align:center">কর্মের নিমিত্তে কর্তা<br><b>৪র্থী তৎপুরুষ</b></div>	সমাস::৪র্থী_তৎপুরুষ p8
+<div style="font-size:56px; text-align:center">সদর্প</div>	<div style="font-size:40px; text-align:center">দর্পের সহিত বর্তমান<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p8
+<div style="font-size:56px; text-align:center">নিমরাজি</div>	<div style="font-size:40px; text-align:center">ঈষৎ রাজি<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p8
+<div style="font-size:56px; text-align:center">রাজায় রাজায়</div>	<div style="font-size:40px; text-align:center">রাজায় ও রাজায়<br><b>অলুক দ্বন্দ্ব</b></div>	সমাস::অলুক_দ্বন্দ্ব p8
+<div style="font-size:56px; text-align:center">জীবনবীমা</div>	<div style="font-size:40px; text-align:center">জীবন রক্ষার্থে বীমা<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p9
+<div style="font-size:56px; text-align:center">যুবজানি</div>	<div style="font-size:40px; text-align:center">যুবতী জায়া যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p9
+<div style="font-size:56px; text-align:center">অতিথি</div>	<div style="font-size:40px; text-align:center">তিথি নেই যার<br><b>নঞ্ বহুব্রীহি</b></div>	সমাস::নঞ্_বহুব্রীহি p9
+<div style="font-size:56px; text-align:center">পঞ্চানন</div>	<div style="font-size:40px; text-align:center">পঞ্চ আনন যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p9
+<div style="font-size:56px; text-align:center">শতাব্দী</div>	<div style="font-size:40px; text-align:center">শত অব্দের সমাহার<br><b>দ্বিগু</b></div>	সমাস::দ্বিগু p9
+<div style="font-size:56px; text-align:center">হস্তলিখিত</div>	<div style="font-size:40px; text-align:center">হস্ত দ্বারা লিখিত<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p9
+<div style="font-size:56px; text-align:center">সিংহাসন</div>	<div style="font-size:40px; text-align:center">সিংহ চিহ্নিত আসন<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p9
+<div style="font-size:56px; text-align:center">উদ্বেল</div>	<div style="font-size:40px; text-align:center">বেলাকে অতিক্রান্ত<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p9
+<div style="font-size:56px; text-align:center">কুম্ভকার</div>	<div style="font-size:40px; text-align:center">কুম্ভ করে যে<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p9
+<div style="font-size:56px; text-align:center">চপেটাঘাত</div>	<div style="font-size:40px; text-align:center">চপেট দ্বারা আঘাত<br><b>৩য়া তৎপুরুষ</b></div>	সমাস::৩য়া_তৎপুরুষ p9
+<div style="font-size:56px; text-align:center">কালসাপ</div>	<div style="font-size:40px; text-align:center">কাল তুল্য সাপ<br><b>নিত্য</b></div>	সমাস::নিত্য p9
+<div style="font-size:56px; text-align:center">ওষ্ঠাধর</div>	<div style="font-size:40px; text-align:center">ওষ্ঠ ও অধর<br><b>দ্বন্দ্ব</b></div>	সমাস::দ্বন্দ্ব p9
+<div style="font-size:56px; text-align:center">প্রগতি</div>	<div style="font-size:40px; text-align:center">প্র যে গতি<br><b>প্রাদি</b></div>	সমাস::প্রাদি p9
+<div style="font-size:56px; text-align:center">রক্তকমল</div>	<div style="font-size:40px; text-align:center">রক্ত কমলের ন্যায়<br><b>উপমিত কর্মধারয়</b></div>	সমাস::উপমিত_কর্মধারয় p9
+<div style="font-size:56px; text-align:center">তিমিরকুন্তলা</div>	<div style="font-size:40px; text-align:center">তিমিরের ন্যায় কুন্তল যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p9
+<div style="font-size:56px; text-align:center">বউদি</div>	<div style="font-size:40px; text-align:center">যিনি বউ তিনি দিদি<br><b>কর্মধারয়</b></div>	সমাস::কর্মধারয় p9
+<div style="font-size:56px; text-align:center">রক্তারক্তি</div>	<div style="font-size:40px; text-align:center">রক্তে রক্তে যে লড়াই<br><b>ব্যতিহার বহুব্রীহি</b></div>	সমাস::ব্যতিহার_বহুব্রীহি p9
+<div style="font-size:56px; text-align:center">সতীর্থ</div>	<div style="font-size:40px; text-align:center">সমান তীর্থ যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p9
+<div style="font-size:56px; text-align:center">গলাগলি</div>	<div style="font-size:40px; text-align:center">গলায় গলায় যে ভাব<br><b>ব্যতিহার বহুব্রীহি</b></div>	সমাস::ব্যতিহার_বহুব্রীহি p10
+<div style="font-size:56px; text-align:center">তন্মাত্র</div>	<div style="font-size:40px; text-align:center">কেবল মাত্র<br><b>নিত্য</b></div>	সমাস::নিত্য p10
+<div style="font-size:56px; text-align:center">ত্রিলোক</div>	<div style="font-size:40px; text-align:center">তিন লোকের সমাহার<br><b>দ্বিগু</b></div>	সমাস::দ্বিগু p10
+<div style="font-size:56px; text-align:center">পাষাণস্তূপ</div>	<div style="font-size:40px; text-align:center">পাষাণের স্তূপ<br><b>৬ষ্ঠী তৎপুরুষ</b></div>	সমাস::৬ষ্ঠী_তৎপুরুষ p10
+<div style="font-size:56px; text-align:center">বিরানব্বই</div>	<div style="font-size:40px; text-align:center">দুই ও নব্বই<br><b>নিত্য</b></div>	সমাস::নিত্য p10
+<div style="font-size:56px; text-align:center">হতাহত</div>	<div style="font-size:40px; text-align:center">হত ও আহত<br><b>দ্বন্দ্ব</b></div>	সমাস::দ্বন্দ্ব p10
+<div style="font-size:56px; text-align:center">উদ্বাস্তু</div>	<div style="font-size:40px; text-align:center">বাস্তু থেকে উৎখাত হয়েছে যে<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p10
+<div style="font-size:56px; text-align:center">বর্ণচোরা</div>	<div style="font-size:40px; text-align:center">বর্ণ চুরি করে যে<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p10
+<div style="font-size:56px; text-align:center">প্রভাষক</div>	<div style="font-size:40px; text-align:center">প্রকৃষ্ট ভাষণ দেন যিনি<br><b>উপপদ তৎপুরুষ</b></div>	সমাস::উপপদ_তৎপুরুষ p10
+<div style="font-size:56px; text-align:center">প্রবাদ</div>	<div style="font-size:40px; text-align:center">প্র (প্রকৃষ্ট) যে বাদ<br><b>প্রাদি</b></div>	সমাস::প্রাদি p10
+<div style="font-size:56px; text-align:center">প্রশান্তি</div>	<div style="font-size:40px; text-align:center">প্র (প্রকৃষ্ট) যে শান্তি<br><b>প্রাদি</b></div>	সমাস::প্রাদি p10
+<div style="font-size:56px; text-align:center">সুহৃদয়</div>	<div style="font-size:40px; text-align:center">সুন্দর হৃদয় যার<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p10
+<div style="font-size:56px; text-align:center">জয়ন্তী</div>	<div style="font-size:40px; text-align:center">জন্মের জন্য উৎসব<br><b>বহুব্রীহি</b></div>	সমাস::বহুব্রীহি p10
+<div style="font-size:56px; text-align:center">ঘনশ্যাম</div>	<div style="font-size:40px; text-align:center">ঘনের ন্যায় শ্যাম<br><b>উপমান কর্মধারয়</b></div>	সমাস::উপমান_কর্মধারয় p10
+<div style="font-size:56px; text-align:center">গণ্যমান্য</div>	<div style="font-size:40px; text-align:center">যিনি গণ্য তিনি মান্য<br><b>কর্মধারয়</b></div>	সমাস::কর্মধারয় p10
+<div style="font-size:56px; text-align:center">প্রতিবিপ্লব</div>	<div style="font-size:40px; text-align:center">বিপ্লবের প্রতিরূপ<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p10
+<div style="font-size:56px; text-align:center">অগ্নিবীণা</div>	<div style="font-size:40px; text-align:center">অগ্নি রূপ বীণা<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p10
+<div style="font-size:56px; text-align:center">একাদশ</div>	<div style="font-size:40px; text-align:center">এক অধিক দশ<br><b>মধ্যপদলোপী কর্মধারয়</b></div>	সমাস::মধ্যপদলোপী_কর্মধারয় p10
+<div style="font-size:56px; text-align:center">মায়েঝিয়ে</div>	<div style="font-size:40px; text-align:center">মায়ে ও ঝিয়ে<br><b>অলুক দ্বন্দ্ব</b></div>	সমাস::অলুক_দ্বন্দ্ব p10
+<div style="font-size:56px; text-align:center">লোকভয়</div>	<div style="font-size:40px; text-align:center">লোক থেকে ভয়<br><b>৫মী তৎপুরুষ</b></div>	সমাস::৫মী_তৎপুরুষ p10
+<div style="font-size:56px; text-align:center">রক্তনদী</div>	<div style="font-size:40px; text-align:center">রক্ত রূপ নদী<br><b>রূপক কর্মধারয়</b></div>	সমাস::রূপক_কর্মধারয় p10
+<div style="font-size:56px; text-align:center">হরতাল</div>	<div style="font-size:40px; text-align:center">তালের অভাব<br><b>অব্যয়ীভাব</b></div>	সমাস::অব্যয়ীভাব p10
