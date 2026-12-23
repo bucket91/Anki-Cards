@@ -1,0 +1,177 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Bangla::Paper2::Paribhashik
+#tags column:3
+<div style="font-size:56px; text-align:center;">Acting</div>	<div style="font-size:40px; text-align:center;"><b>অভিনয় / ভারপ্রাপ্ত</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Biography</div>	<div style="font-size:40px; text-align:center;"><b>কড়চা / জীবনচরিত / জীবনী</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Cabinet</div>	<div style="font-size:40px; text-align:center;"><b>মন্ত্রিসভা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Copyright</div>	<div style="font-size:40px; text-align:center;"><b>গ্রন্থস্বত্ব</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Dialect</div>	<div style="font-size:40px; text-align:center;"><b>উপভাষা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Documentary</div>	<div style="font-size:40px; text-align:center;"><b>প্রামাণ্যচিত্র</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Global</div>	<div style="font-size:40px; text-align:center;"><b>বৈশ্বিক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Legend</div>	<div style="font-size:40px; text-align:center;"><b>কিংবদন্তি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Manifesto</div>	<div style="font-size:40px; text-align:center;"><b>ইশতেহার</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Manuscript</div>	<div style="font-size:40px; text-align:center;"><b>পাণ্ডুলিপি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Nursery</div>	<div style="font-size:40px; text-align:center;"><b>শিশুশালা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Oath</div>	<div style="font-size:40px; text-align:center;"><b>শপথ / শপথবাক্য</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Public works</div>	<div style="font-size:40px; text-align:center;"><b>গণপূর্ত</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Quack</div>	<div style="font-size:40px; text-align:center;"><b>হাতুড়ে / হাতুড়ে ডাক্তার</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Urban</div>	<div style="font-size:40px; text-align:center;"><b>পৌর / নগর</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Vacation</div>	<div style="font-size:40px; text-align:center;"><b>অবকাশ / ছুটি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Walkout</div>	<div style="font-size:40px; text-align:center;"><b>কক্ষত্যাগ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Acid</div>	<div style="font-size:40px; text-align:center;"><b>অম্ল</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Affidavit</div>	<div style="font-size:40px; text-align:center;"><b>হলফনামা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Agenda</div>	<div style="font-size:40px; text-align:center;"><b>আলোচ্যসূচি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Aid</div>	<div style="font-size:40px; text-align:center;"><b>অনুদান / সাহায্য</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Air Hostess</div>	<div style="font-size:40px; text-align:center;"><b>বিমানবালা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Audio</div>	<div style="font-size:40px; text-align:center;"><b>শ্রুতি / শ্রুতিযোগ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Autograph</div>	<div style="font-size:40px; text-align:center;"><b>অলেখ্য / স্বহস্তলিখন / স্বাক্ষর</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Autonomous</div>	<div style="font-size:40px; text-align:center;"><b>স্বায়ত্তশাসিত / স্বশাসিত</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Bail</div>	<div style="font-size:40px; text-align:center;"><b>জামিন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Ballot</div>	<div style="font-size:40px; text-align:center;"><b>গোপন ভোট / ব্যালট</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Bookpost</div>	<div style="font-size:40px; text-align:center;"><b>খোলা ডাক / বুকপোস্ট</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Boycott</div>	<div style="font-size:40px; text-align:center;"><b>বর্জন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Bulletin</div>	<div style="font-size:40px; text-align:center;"><b>ইশতেহার / বুলেটিন / সংবাদ-পত্রিকা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Cartoon</div>	<div style="font-size:40px; text-align:center;"><b>কার্টুন / ব্যঙ্গচিত্র</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Census</div>	<div style="font-size:40px; text-align:center;"><b>আদমশুমারি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Constitution</div>	<div style="font-size:40px; text-align:center;"><b>সংবিধান</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Comet</div>	<div style="font-size:40px; text-align:center;"><b>ধূমকেতু</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Data</div>	<div style="font-size:40px; text-align:center;"><b>উপাত্ত</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Deed</div>	<div style="font-size:40px; text-align:center;"><b>দলিল</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Dynamic</div>	<div style="font-size:40px; text-align:center;"><b>গতিশীল</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Geology</div>	<div style="font-size:40px; text-align:center;"><b>ভূতত্ত্ব</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Goods</div>	<div style="font-size:40px; text-align:center;"><b>পণ্য / মাল</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Green Room</div>	<div style="font-size:40px; text-align:center;"><b>সাজঘর / প্রস্তুতিকক্ষ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Headline</div>	<div style="font-size:40px; text-align:center;"><b>শিরোনাম</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Hostile</div>	<div style="font-size:40px; text-align:center;"><b>শত্রুপক্ষীয়</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Immigrant</div>	<div style="font-size:40px; text-align:center;"><b>অভিবাসী</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Impeachment</div>	<div style="font-size:40px; text-align:center;"><b>অভিশংসন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Income Tax</div>	<div style="font-size:40px; text-align:center;"><b>আয়কর</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Index</div>	<div style="font-size:40px; text-align:center;"><b>নির্ঘণ্ট / সূচক / সূচি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Intellectual</div>	<div style="font-size:40px; text-align:center;"><b>বুদ্ধিজীবী</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Irrigation</div>	<div style="font-size:40px; text-align:center;"><b>জলসেচন / সেচব্যবস্থা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Jail code</div>	<div style="font-size:40px; text-align:center;"><b>কারাবিধি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Journal</div>	<div style="font-size:40px; text-align:center;"><b>সাময়িকপত্র</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Leap year</div>	<div style="font-size:40px; text-align:center;"><b>অধিবর্ষ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Memorandum</div>	<div style="font-size:40px; text-align:center;"><b>স্মারকলিপি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Motion</div>	<div style="font-size:40px; text-align:center;"><b>গতি / প্রস্তাব</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Nomination</div>	<div style="font-size:40px; text-align:center;"><b>মনোনয়ন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Para</div>	<div style="font-size:40px; text-align:center;"><b>অনুচ্ছেদ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Principle</div>	<div style="font-size:40px; text-align:center;"><b>তত্ত্ব / নীতি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Quality</div>	<div style="font-size:40px; text-align:center;"><b>গুণ / উপযোগিতা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Republic</div>	<div style="font-size:40px; text-align:center;"><b>প্রজাতন্ত্র</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Rank</div>	<div style="font-size:40px; text-align:center;"><b>পদমর্যাদা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Signal</div>	<div style="font-size:40px; text-align:center;"><b>সংকেত</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Token</div>	<div style="font-size:40px; text-align:center;"><b>প্রতীক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Warcrime</div>	<div style="font-size:40px; text-align:center;"><b>যুদ্ধাপরাধ / যুদ্ধাপরাধী</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">X-ray</div>	<div style="font-size:40px; text-align:center;"><b>রঞ্জনরশ্মি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Zodiac</div>	<div style="font-size:40px; text-align:center;"><b>রাশিচক্র</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Academy</div>	<div style="font-size:40px; text-align:center;"><b>একাডেমি / বিদ্যানিকেতন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Allegation</div>	<div style="font-size:40px; text-align:center;"><b>অভিযোগ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Bankrupt</div>	<div style="font-size:40px; text-align:center;"><b>দেউলিয়া</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Beverage</div>	<div style="font-size:40px; text-align:center;"><b>পানীয়</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Bilingual</div>	<div style="font-size:40px; text-align:center;"><b>দ্বিভাষিক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Booklet</div>	<div style="font-size:40px; text-align:center;"><b>পুস্তিকা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Capital</div>	<div style="font-size:40px; text-align:center;"><b>পুঁজি / মূলধন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Civil</div>	<div style="font-size:40px; text-align:center;"><b>অসামরিক / দেওয়ানি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Concession</div>	<div style="font-size:40px; text-align:center;"><b>ছাড় / রিয়াদ / রেয়াত</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Deputy</div>	<div style="font-size:40px; text-align:center;"><b>উপ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Dialogue</div>	<div style="font-size:40px; text-align:center;"><b>সংলাপ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Dividend</div>	<div style="font-size:40px; text-align:center;"><b>লভ্যাংশ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Division</div>	<div style="font-size:40px; text-align:center;"><b>বিভাগ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Draft</div>	<div style="font-size:40px; text-align:center;"><b>খসড়া</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Duplicate</div>	<div style="font-size:40px; text-align:center;"><b>প্রতিলিপি / প্রতিরূপ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Editor</div>	<div style="font-size:40px; text-align:center;"><b>সম্পাদক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">E-mail</div>	<div style="font-size:40px; text-align:center;"><b>ই-মেইল / বৈদ্যুতিন চিঠি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Embargo</div>	<div style="font-size:40px; text-align:center;"><b>নিষেধাজ্ঞা / বাণিজ্য অবরোধ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Era</div>	<div style="font-size:40px; text-align:center;"><b>অব্দ / যুগ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Estimate</div>	<div style="font-size:40px; text-align:center;"><b>প্রাক্কলন / হিসাব</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Evaluation</div>	<div style="font-size:40px; text-align:center;"><b>মূল্যায়ন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Exhibition</div>	<div style="font-size:40px; text-align:center;"><b>প্রদর্শনী</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Eye-wash</div>	<div style="font-size:40px; text-align:center;"><b>ধোঁকাবাজি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Eye-witness</div>	<div style="font-size:40px; text-align:center;"><b>প্রত্যক্ষদর্শী</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Farce</div>	<div style="font-size:40px; text-align:center;"><b>প্রহসন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Fine Arts</div>	<div style="font-size:40px; text-align:center;"><b>চারুকলা / শিল্পকলা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Gazetted</div>	<div style="font-size:40px; text-align:center;"><b>গেজেটভুক্ত / সরকারি গেজেটভুক্ত</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Generation</div>	<div style="font-size:40px; text-align:center;"><b>প্রজন্ম</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Gratuity</div>	<div style="font-size:40px; text-align:center;"><b>আনুতোষিক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Hood</div>	<div style="font-size:40px; text-align:center;"><b>টুপি / ঢাকনা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Idiom</div>	<div style="font-size:40px; text-align:center;"><b>বাগধারা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Instalment</div>	<div style="font-size:40px; text-align:center;"><b>কিস্তি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Isolation</div>	<div style="font-size:40px; text-align:center;"><b>একাকীত্ব / বিচ্ছিন্নকরণ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Judgement</div>	<div style="font-size:40px; text-align:center;"><b>বিচার / রায়</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Justice</div>	<div style="font-size:40px; text-align:center;"><b>ন্যায়বিচার / বিচারপতি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Key-word</div>	<div style="font-size:40px; text-align:center;"><b>মুখ্য শব্দ / মূল শব্দ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Kingdom</div>	<div style="font-size:40px; text-align:center;"><b>রাজ্য</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Liberal</div>	<div style="font-size:40px; text-align:center;"><b>উদার / উদারপন্থী</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Lien</div>	<div style="font-size:40px; text-align:center;"><b>পূর্বস্বত্ব</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Light year</div>	<div style="font-size:40px; text-align:center;"><b>আলোকবর্ষ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">List Mail</div>	<div style="font-size:40px; text-align:center;"><b>তালিকাভুক্ত ডাক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Manpower</div>	<div style="font-size:40px; text-align:center;"><b>জনশক্তি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Myth</div>	<div style="font-size:40px; text-align:center;"><b>পুরাণ / পৌরাণিক কাহিনী</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Note</div>	<div style="font-size:40px; text-align:center;"><b>বক্তব্য / উল্লেখযোগ্য / লক্ষণীয়</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Neutral</div>	<div style="font-size:40px; text-align:center;"><b>নিরপেক্ষ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Newspaper</div>	<div style="font-size:40px; text-align:center;"><b>সংবাদপত্র</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Octave</div>	<div style="font-size:40px; text-align:center;"><b>অষ্টক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Observation</div>	<div style="font-size:40px; text-align:center;"><b>পর্যবেক্ষণ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Option</div>	<div style="font-size:40px; text-align:center;"><b>ইচ্ছা / বিকল্প</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Orbit</div>	<div style="font-size:40px; text-align:center;"><b>কক্ষপথ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Plant</div>	<div style="font-size:40px; text-align:center;"><b>উদ্ভিদ / চারাগাছ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Portal</div>	<div style="font-size:40px; text-align:center;"><b>প্রবেশদ্বার</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Postpaid</div>	<div style="font-size:40px; text-align:center;"><b>উত্তরপ্রদেয়</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Prepaid</div>	<div style="font-size:40px; text-align:center;"><b>পূর্বপ্রদেয়</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Primitive</div>	<div style="font-size:40px; text-align:center;"><b>আদিম</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Profession</div>	<div style="font-size:40px; text-align:center;"><b>বৃত্তি / পেশা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Quantity</div>	<div style="font-size:40px; text-align:center;"><b>মাত্রা / পরিমাণ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Rational</div>	<div style="font-size:40px; text-align:center;"><b>যুক্তিসঙ্গত / যৌক্তিক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Racism</div>	<div style="font-size:40px; text-align:center;"><b>বর্ণবাদ / জাতিবিদ্বেষ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Referendum</div>	<div style="font-size:40px; text-align:center;"><b>গণভোট</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Renew</div>	<div style="font-size:40px; text-align:center;"><b>নবায়ন করা / নবায়ন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Revenue</div>	<div style="font-size:40px; text-align:center;"><b>রাজস্ব</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Reward</div>	<div style="font-size:40px; text-align:center;"><b>পুরস্কার / প্রতিদান</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Significant</div>	<div style="font-size:40px; text-align:center;"><b>তাৎপর্য</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Sponsor</div>	<div style="font-size:40px; text-align:center;"><b>পৃষ্ঠপোষক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Stamp</div>	<div style="font-size:40px; text-align:center;"><b>ডাকটিকিট / সিলমোহর</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Surplus</div>	<div style="font-size:40px; text-align:center;"><b>উদ্বৃত্ত</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Symbol</div>	<div style="font-size:40px; text-align:center;"><b>প্রতীক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Syntax</div>	<div style="font-size:40px; text-align:center;"><b>বাক্য-প্রকরণ / বাক্যতত্ত্ব</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Terminology</div>	<div style="font-size:40px; text-align:center;"><b>পরিভাষা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Tradition</div>	<div style="font-size:40px; text-align:center;"><b>ঐতিহ্য</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Transport</div>	<div style="font-size:40px; text-align:center;"><b>পরিবহন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Tribunal</div>	<div style="font-size:40px; text-align:center;"><b>ট্রাইব্যুনাল / বিচারালয়</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Vaccine</div>	<div style="font-size:40px; text-align:center;"><b>প্রতিষেধক / টিকা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Valid</div>	<div style="font-size:40px; text-align:center;"><b>বৈধ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Vehicle</div>	<div style="font-size:40px; text-align:center;"><b>যানবাহন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Venue</div>	<div style="font-size:40px; text-align:center;"><b>স্থান</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Will</div>	<div style="font-size:40px; text-align:center;"><b>উইল / ইচ্ছাপত্র</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Xerox</div>	<div style="font-size:40px; text-align:center;"><b>ফটোকপি / জেরক্স</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Year book</div>	<div style="font-size:40px; text-align:center;"><b>বর্ষপঞ্জি / বর্ষগ্রন্থ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Zone</div>	<div style="font-size:40px; text-align:center;"><b>অঞ্চল</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Art</div>	<div style="font-size:40px; text-align:center;"><b>শিল্প / কলা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">By-law</div>	<div style="font-size:40px; text-align:center;"><b>উপ-আইন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Gain</div>	<div style="font-size:40px; text-align:center;"><b>লাভ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Galaxy</div>	<div style="font-size:40px; text-align:center;"><b>ছায়াপথ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Hoarder</div>	<div style="font-size:40px; text-align:center;"><b>মজুতদার</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Interpreter</div>	<div style="font-size:40px; text-align:center;"><b>দোভাষী</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Jail</div>	<div style="font-size:40px; text-align:center;"><b>কয়েদখানা / জেল</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Nationalism</div>	<div style="font-size:40px; text-align:center;"><b>জাতীয়তাবাদ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Obedient</div>	<div style="font-size:40px; text-align:center;"><b>অনুগত</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Provost</div>	<div style="font-size:40px; text-align:center;"><b>প্রাধ্যক্ষ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Realism</div>	<div style="font-size:40px; text-align:center;"><b>বাস্তববাদ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Reform</div>	<div style="font-size:40px; text-align:center;"><b>সংস্কার</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Study</div>	<div style="font-size:40px; text-align:center;"><b>অধ্যয়ন / পাঠ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Skill</div>	<div style="font-size:40px; text-align:center;"><b>দক্ষতা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Secular</div>	<div style="font-size:40px; text-align:center;"><b>ধর্মনিরপেক্ষ</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Virus</div>	<div style="font-size:40px; text-align:center;"><b>ভাইরাস / জীবাণু</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Vision</div>	<div style="font-size:40px; text-align:center;"><b>দৃষ্টি / স্বপ্ন</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Zoo</div>	<div style="font-size:40px; text-align:center;"><b>চিড়িয়াখানা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Ability</div>	<div style="font-size:40px; text-align:center;"><b>কর্মদক্ষতা / সামর্থ্য</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Accessories</div>	<div style="font-size:40px; text-align:center;"><b>আনুষঙ্গিক যন্ত্রপাতি / সরঞ্জাম</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Act</div>	<div style="font-size:40px; text-align:center;"><b>আইন / বিধান</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Ad-hoc</div>	<div style="font-size:40px; text-align:center;"><b>তদর্থক / সাময়িক</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Agent</div>	<div style="font-size:40px; text-align:center;"><b>অভিকর্তা / প্রতিনিধি</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Balcony</div>	<div style="font-size:40px; text-align:center;"><b>বারান্দা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Caption</div>	<div style="font-size:40px; text-align:center;"><b>শিরোনাম</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Catalogue</div>	<div style="font-size:40px; text-align:center;"><b>তালিকা</b></div>	paper2 paribhashik
+<div style="font-size:56px; text-align:center;">Guilty</div>	<div style="font-size:40px; text-align:center;"><b>অপরাধী</b></div>	paper2 paribhashik
